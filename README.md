@@ -30,13 +30,13 @@ Finix Terminal is a custom Windows CLI environment that provides useful tools fo
 **1. Clone the repository**
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/acauntf09-png/Finix/
 ```
 
 **2. Open the project directory**
 
 ```bash
-cd FINIX
+cd Finix
 ```
 
 **3. Install dependencies**
